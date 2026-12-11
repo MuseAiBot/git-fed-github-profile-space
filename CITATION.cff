@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use git-fed-github-profile-space, please cite it as below."
+type: software
+title: git-fed-github-profile-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the Git-FED GitHub Profile Muse space. Saved Dec 10, 2026."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/git-fed-github-profile-space"
+url: "https://museaibot.github.io/git-fed-github-profile-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
