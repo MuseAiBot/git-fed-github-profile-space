@@ -2,7 +2,6 @@
 
 # Git-FED GitHub Profile
 
-![Git Fed Github Profile Space](assets/hero.svg)
 
 Backup snapshot of the Muse space **Git-FED GitHub Profile** (slug `git-fed-github-profile`), saved Dec 10, 2026.
 
